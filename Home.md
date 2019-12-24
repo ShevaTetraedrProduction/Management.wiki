@@ -6,5 +6,6 @@ Authentic photo:
 
 Menu photo:
 ![](https://github.com/ShevaTetraedrProduction/Management/blob/master/img/completedImg/menuCompleted.png)
+
 Classes photo:
 ![](https://github.com/ShevaTetraedrProduction/Management/blob/master/img/completedImg/classesCompleted.png)
